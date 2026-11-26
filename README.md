@@ -6,9 +6,9 @@ AlloGator scores every other residue by the attention it receives from the
 active-site residues; high-attention, non-contacting residues tend to be
 allosteric.
 
-Method and benchmarks: Kannan et al., *Single-Sequence, Structure-Free
-Allosteric Residue Prediction with Protein Language Models*, bioRxiv (2024),
-doi:[10.1101/2024.10.03.616547](https://doi.org/10.1101/2024.10.03.616547).
+Method and benchmarks: Kannan GR, Zheng C, Hie BL, and Kim PS (2026).
+[Single-sequence, structure-free allosteric residue prediction with protein language models](https://doi.org/10.1016/j.cels.2026.101784).
+*Cell Systems*, 101784.
 Code & data: <https://github.com/g0kulkannan/allogator_webapp>.
 
 ---
